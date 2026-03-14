@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "minesorcery",
+	"version": "${version}",
+	"name": "MineSorcery",
+	"description": "a mod about JJK and some of its Techniques",
+	"authors": [
+		"Miguel"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/minesorcery/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.michael.minesorcery.MineSorcery"
+		],
+		"client": [
+			"net.michael.minesorcery.MineSorceryClient"
+		],
+		"fabric-datagen": [
+			"net.michael.minesorcery.MineSorceryDataGenerator"
+		]
+	},
+	"mixins": [
+		"minesorcery.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
