@@ -14,8 +14,6 @@ import net.minecraft.util.Identifier;
 public class ModItems {
     public static final Item RUBY = registerItem("ruby", new Item(new FabricItemSettings()));
 
-
-
     private static void addItemsToIngredientGroup(FabricItemGroupEntries entries){
         entries.add(RUBY);
     }
@@ -29,4 +27,3 @@ public class ModItems {
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.INGREDIENTS).register(ModItems::addItemsToIngredientGroup);
     }
 }
-
